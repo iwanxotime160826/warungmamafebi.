@@ -1,0 +1,328 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Warung Mama Febi - Menyediakan gado-gado lezat, aneka gorengan renyah, es teh segar, dan kopi nikmat dengan cita rasa khas rumahan.">
+    <title>Warung Mama Febi - Cita Rasa Khas Rumahan</title>
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Custom JS -->
+    <script src="app.js" defer></script>
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <span class="logo-accent">Mama</span> Febi
+            </a>
+            
+            <nav class="nav-menu" id="navMenu">
+                <a href="#home" class="nav-link active">Beranda</a>
+                <a href="#menu" class="nav-link">Menu</a>
+                <a href="#tentang" class="nav-link">Tentang Kami</a>
+                <a href="#kontak" class="nav-link">Kontak</a>
+            </nav>
+
+            <div class="nav-actions">
+                <button class="cart-toggle-btn" id="cartToggleBtn" aria-label="Buka Keranjang">
+                    <i data-lucide="shopping-bag"></i>
+                    <span class="cart-badge" id="cartBadge">0</span>
+                </button>
+                <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="Menu Utama">
+                    <i data-lucide="menu" id="menuIcon"></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero" id="home">
+        <div class="hero-glow"></div>
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="hero-badge">Warung Makan Khas Nusantara</span>
+                <h1 class="hero-title">Kehangatan Rasa <br><span class="text-gradient">Resep Ibu</span></h1>
+                <p class="hero-desc">
+                    Nikmati lezatnya Gado-Gado bumbu kacang legendaris, aneka Gorengan hangat yang renyah, ditemani kesegaran Es Teh manis dan aroma Kopi pilihan khas Warung Mama Febi.
+                </p>
+                <div class="hero-actions">
+                    <a href="#menu" class="btn btn-primary">Lihat Menu Kami</a>
+                    <a href="#tentang" class="btn btn-outline">Cerita Kami</a>
+                </div>
+                <div class="hero-features">
+                    <div class="feature-item">
+                        <i data-lucide="check-circle" class="icon-success"></i>
+                        <span>Bumbu Alami & Segar</span>
+                    </div>
+                    <div class="feature-item">
+                        <i data-lucide="zap" class="icon-accent"></i>
+                        <span>Digoreng Dadakan</span>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="hero-image-wrapper">
+                <div class="hero-card">
+                    <img src="gado_gado.jpg" alt="Gado-gado Spesial Mama Febi" class="hero-img">
+                    <div class="hero-card-info">
+                        <div class="info-icon">
+                            <i data-lucide="star" class="star-filled"></i>
+                        </div>
+                        <div>
+                            <h4>Gado-Gado Spesial</h4>
+                            <p>Saus kacang giling tradisional</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu-section" id="menu">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-subtitle">Daftar Hidangan</span>
+                <h2 class="section-title">Menu Favorit Anda</h2>
+                <p class="section-desc">Pilihlah dari resep terbaik kami. Semua disajikan hangat dengan bahan-bahan pilihan berkualitas tinggi.</p>
+            </div>
+
+            <!-- Categories Filter -->
+            <div class="menu-filters">
+                <button class="filter-btn active" data-category="semua">Semua Menu</button>
+                <button class="filter-btn" data-category="gado-gado">Gado-Gado</button>
+                <button class="filter-btn" data-category="gorengan">Gorengan</button>
+                <button class="filter-btn" data-category="minuman">Minuman</button>
+            </div>
+
+            <!-- Menu Grid -->
+            <div class="menu-grid" id="menuGrid">
+                <!-- Javascript will render menu items here -->
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about-section" id="tentang">
+        <div class="container about-container">
+            <div class="about-images">
+                <div class="about-img-box img-1">
+                    <img src="gorengan.jpg" alt="Gorengan Hangat">
+                </div>
+                <div class="about-img-box img-2">
+                    <img src="kopi_hitam.jpg" alt="Kopi Hitam Tradisional">
+                </div>
+            </div>
+            <div class="about-content">
+                <span class="section-subtitle">Kisah Kami</span>
+                <h2 class="section-title">Dari Dapur Kecil Penuh Kasih Sayang</h2>
+                <p>
+                    <strong>Warung Mama Febi</strong> bermula dari kecintaan Mama Febi dalam menyajikan masakan tradisional yang lezat untuk keluarga. Hidangan gado-gado dengan saus kacang rahasia yang legit dan gorengan gurih renyah selalu menjadi favorit kerabat dan tetangga sekitar.
+                </p>
+                <p>
+                    Kini, kami menghadirkan cita rasa penuh kehangatan tersebut untuk Anda semua. Dipadukan dengan kenyamanan es teh manis yang segar di siang hari atau segelas kopi hangat penambah semangat, kami siap memanjakan lidah Anda layaknya masakan rumah sendiri.
+                </p>
+                <div class="about-features">
+                    <div class="about-feat-item">
+                        <div class="feat-icon"><i data-lucide="shield-check"></i></div>
+                        <div>
+                            <h4>100% Higienis</h4>
+                            <p>Bahan dicuci bersih & minyak goreng berkualitas diganti berkala.</p>
+                        </div>
+                    </div>
+                    <div class="about-feat-item">
+                        <div class="feat-icon"><i data-lucide="heart"></i></div>
+                        <div>
+                            <h4>Dibuat Dengan Cinta</h4>
+                            <p>Resep rumahan asli yang dipertahankan turun-temurun.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact & Location Section -->
+    <section class="contact-section" id="kontak">
+        <div class="container">
+            <div class="contact-card">
+                <div class="contact-info">
+                    <span class="info-badge">Kontak & Lokasi</span>
+                    <h3>Kunjungi Warung Kami</h3>
+                    <p class="contact-desc">Mampir langsung untuk merasakan kehangatan sajian kami atau hubungi kami untuk pesan antar daerah sekitar.</p>
+                    
+                    <div class="contact-details">
+                        <div class="contact-detail-item">
+                            <div class="icon-circle"><i data-lucide="map-pin"></i></div>
+                            <div>
+                                <h4>Alamat</h4>
+                                <p>Jl. poros turun gunung sp.v jalur 1 barat</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-circle"><i data-lucide="clock"></i></div>
+                            <div>
+                                <h4>Jam Operasional</h4>
+                                <p>Setiap Hari: 06:00 - 14:00 WIB</p>
+                            </div>
+                        </div>
+                        <div class="contact-detail-item">
+                            <div class="icon-circle"><i data-lucide="phone"></i></div>
+                            <div>
+                                <h4>WhatsApp / Telepon</h4>
+                                <p>+62 851-4147-3983</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="contact-map">
+                    <div class="map-placeholder">
+                        <div class="map-icon">
+                            <i data-lucide="map"></i>
+                        </div>
+                        <h4>Peta Lokasi Warung</h4>
+                        <p>Mama Febi berlokasi di area strategis dan mudah diakses kendaraan.</p>
+                        <a href="https://maps.google.com" target="_blank" class="btn btn-primary btn-sm">Buka Google Maps</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container footer-container">
+            <div class="footer-brand">
+                <a href="#" class="logo">
+                    <span class="logo-accent">Mama</span> Febi
+                </a>
+                <p>Menghadirkan hidangan tradisional gado-gado dan aneka gorengan lezat berkualitas tinggi dengan pelayanan ramah.</p>
+            </div>
+            
+            <div class="footer-links">
+                <h4>Navigasi</h4>
+                <a href="#home">Beranda</a>
+                <a href="#menu">Menu</a>
+                <a href="#tentang">Tentang Kami</a>
+                <a href="#kontak">Kontak</a>
+            </div>
+            
+            <div class="footer-social">
+                <h4>Ikuti Kami</h4>
+                <div class="social-icons">
+                    <a href="#" class="social-icon" aria-label="Instagram"><i data-lucide="instagram"></i></a>
+                    <a href="#" class="social-icon" aria-label="Facebook"><i data-lucide="facebook"></i></a>
+                </div>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>&copy; 2026 Warung Mama Febi. All rights reserved. Made with ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Cart Drawer (Slides in from right) -->
+    <div class="cart-drawer-overlay" id="cartOverlay"></div>
+    <div class="cart-drawer" id="cartDrawer">
+        <div class="cart-header">
+            <h3>Keranjang Belanja</h3>
+            <button class="cart-close-btn" id="cartCloseBtn" aria-label="Tutup Keranjang">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        
+        <div class="cart-body" id="cartItemsContainer">
+            <!-- Cart items will be generated dynamically here -->
+            <div class="cart-empty-state" id="cartEmptyState">
+                <i data-lucide="shopping-bag" class="empty-icon"></i>
+                <p>Keranjang Anda masih kosong</p>
+                <a href="#menu" class="btn btn-primary btn-sm" id="emptyCartBtn">Lihat Menu</a>
+            </div>
+        </div>
+        
+        <div class="cart-footer" id="cartFooter">
+            <div class="cart-totals">
+                <div class="total-row">
+                    <span>Subtotal</span>
+                    <span id="cartSubtotal">Rp 0</span>
+                </div>
+                <div class="total-row total-highlight">
+                    <span>Total Pembayaran</span>
+                    <span id="cartTotal">Rp 0</span>
+                </div>
+            </div>
+            <button class="btn btn-primary w-100" id="checkoutBtn">Lanjutkan Pemesanan</button>
+        </div>
+    </div>
+
+    <!-- Checkout Modal -->
+    <div class="modal-overlay" id="checkoutModalOverlay"></div>
+    <div class="modal" id="checkoutModal">
+        <div class="modal-header">
+            <h3>Formulir Pemesanan</h3>
+            <button class="modal-close-btn" id="modalCloseBtn" aria-label="Tutup Formulir">
+                <i data-lucide="x"></i>
+            </button>
+        </div>
+        <form class="modal-body" id="orderForm">
+            <div class="form-group">
+                <label for="customerName">Nama Lengkap <span class="required">*</span></label>
+                <input type="text" id="customerName" placeholder="Masukkan nama Anda" required>
+            </div>
+            
+            <div class="form-group">
+                <label for="orderType">Jenis Pemesanan <span class="required">*</span></label>
+                <select id="orderType" required>
+                    <option value="dine-in">Makan di Sini (Dine In)</option>
+                    <option value="take-away">Bungkus (Take Away)</option>
+                    <option value="delivery">Antar ke Alamat (Delivery)</option>
+                </select>
+            </div>
+            
+            <div class="form-group" id="addressGroup">
+                <label for="customerAddress">Alamat Pengiriman <span class="required">*</span></label>
+                <textarea id="customerAddress" rows="2" placeholder="Masukkan alamat lengkap pengiriman"></textarea>
+            </div>
+            
+            <div class="form-group">
+                <label for="orderNotes">Catatan Tambahan (Opsional)</label>
+                <textarea id="orderNotes" rows="2" placeholder="Contoh: Gado-gado pedas sedang, bakwan kering..."></textarea>
+            </div>
+            
+            <div class="order-summary-box">
+                <h4>Ringkasan Pesanan</h4>
+                <div id="modalOrderItems">
+                    <!-- Dynamic summary -->
+                </div>
+                <div class="modal-total-row">
+                    <span>Total</span>
+                    <span id="modalTotalAmount">Rp 0</span>
+                </div>
+            </div>
+            
+            <button type="submit" class="btn btn-primary w-100 mt-3 btn-whatsapp">
+                <i data-lucide="phone" class="inline-icon"></i> Kirim Pesanan via WhatsApp
+            </button>
+        </form>
+    </div>
+
+    <!-- Notification Toast -->
+    <div class="toast" id="toast">
+        <span id="toastMessage">Item ditambahkan ke keranjang!</span>
+    </div>
+</body>
+</html>
